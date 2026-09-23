@@ -26,7 +26,6 @@ A arquitetura divide-se num **Programa Executável** (instalado nas máquinas do
 ## 📸 Demonstração Visual
 
 ![1](https://raw.githubusercontent.com/joaork/GetHardware/main/1.png)
-![2](https://raw.githubusercontent.com/joaork/GetHardware/main/2.png)
 ![3](https://raw.githubusercontent.com/joaork/GetHardware/main/3.png)
 ![4](https://raw.githubusercontent.com/joaork/GetHardware/main/4.png)
 ![5](https://raw.githubusercontent.com/joaork/GetHardware/main/5.png)
